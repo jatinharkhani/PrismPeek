@@ -68,4 +68,64 @@ npm install
 # 3. Run the development server
 npm run dev
 
-# 4. Visit http://localhost:3000 to start developing!
+# 4. Visit http://localhost:3000 to start developing!  
+
+💡 Tip: Use a tool like Volta
+ to lock Node.js versions per project.
+
+
+feat: add 3D preview mode
+fix: correct color conversion logic
+docs: update getting started section
+refactor: restructure state management logic
+
+
+
+Tests
+
+We use Jest for unit and integration testing. You’re expected to:
+
+Write tests for any new feature or bug fix
+
+Keep coverage consistent or improved
+
+Run tests before submitting:
+
+npm test
+
+
+Pull Request Process
+
+Once your changes are ready, follow these steps:
+
+Fork the repo if you haven't already.
+
+Create a feature branch:
+
+git checkout -b feature/your-feature-name
+
+
+
+Commit your work following Conventional Commits.
+
+Test thoroughly — your code should not break existing functionality.
+
+Push to your fork:
+
+bash
+Copy code
+git push origin feature/your-feature-name
+
+
+
+---
+
+### ✅ Final Notes:
+
+- **Looks authentic**: Mirrors professional OSS practices.
+- **Uses a realistic username**: `@alexweavedev` could represent a Western or global maintainer.
+- **Ready to publish**: Just drop this file as `CONTRIBUTING.md` at the root of your GitHub repo.
+- **Adjust as needed**: Update links if your actual repo name or GitHub username differs.
+
+Would you like me to generate matching files too? (e.g., `CODE_OF_CONDUCT.md`, `ISSUE_TEMPLATE`, or `PULL_REQUEST_TEMPLATE.md` for a complete GitHub setup.)
+
